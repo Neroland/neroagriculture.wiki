@@ -15,6 +15,8 @@ to 1.0.
 
 A gentle four-season cycle ships for the Overworld by default. Active and upcoming phases show in the crop
 shift-click readout and in the greenhouse and crop-tower status.
+When a cycle period does not divide evenly into its phases, the final phase includes the remaining
+ticks and the forecast counts down to the actual wraparound.
 
 ## Datapack configuration
 
@@ -41,5 +43,9 @@ couple of arithmetic operations — cycles never evaluate a calendar or scan cro
 Space weather and events can layer on through the `CycleApi` provider seam — Nerospace or NeroEvents may
 register a provider whose modifier multiplies the profile's. When no provider is registered the external
 contribution is exactly 1.0, so cycles work fully standalone.
+
+A positive cycle yield multiplier cannot round an otherwise productive resource harvest below one
+fragment. A zero base yield, zero global yield setting, or zero yield multiplier can still produce no
+fragments, and the per-tier cap still applies.
 
 See also: [Growth Conditions](Growth-Conditions.md), [Resource Crops](Resource-Crops.md).

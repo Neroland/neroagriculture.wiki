@@ -21,6 +21,8 @@ the game.
 Feed the controller through Core [side configuration](Side-Configuration.md):
 
 - **Resource seeds** into the seed slots — the tower plants empty slots from them.
+- A resource with a required world can only be planted, grown and harvested in that world. The tower
+  reports a wrong-dimension blocker and leaves an ineligible seed in its input slot.
 - **Nero Flux and Nutrient** — each growth step costs the same NF and nutrient as a powered grow bed.
 - An optional **Speed or Yield Fertiliser** in the fertiliser slot boosts growth or harvest within the same
   caps as field fertiliser. A Yield Fertiliser dose is only consumed when a harvest actually banks its
@@ -33,6 +35,10 @@ Feed the controller through Core [side configuration](Side-Configuration.md):
 Each cycle the controller works a bounded number of slots from a rolling cursor: it plants an empty slot,
 advances a growing one (paying NF/nutrient), or harvests a mature one. Planting, the progression gate,
 capped yield, and genetics/fertiliser bonuses all use the **same shared logic** as ordinary crops.
+
+With owner tracking enabled, the controller records its placing player for progression checks. Older
+ownerless controllers record the first player to open them. A player-gated crop pauses while that owner is
+offline; an ungated crop can continue. See [Ownership and claims](Automation.md#ownership-and-claims).
 
 ### Environment surcharge
 

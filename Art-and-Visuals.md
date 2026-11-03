@@ -2,20 +2,60 @@
 
 NeroAgriculture ships a cohesive **"hydroponics lab"** look: bright white/light-grey composite
 housing with a bio-green accent (keyed to the mod logo), soil and foliage organics for beds and
-crops, and the five fragment tiers coloured from the material catalog. Every block, item and crop has
-a hand-tuned procedural texture — no vanilla placeholders remain.
+crops, and the five fragment tiers coloured from the material catalog. Most blocks, items and crops use
+the mod's procedural textures; the curated seed models below intentionally reuse Minecraft's material
+textures on custom geometry.
+
+## Resource seed models
+
+Minecraft 26.1.2 and newer select the seed model directly from the saved material component, so existing
+seeds retain their identity and genetics without conversion. These designs use separate
+geometry and familiar material textures:
+
+| Resource | Model detail |
+| --- | --- |
+| Coal | Irregular dark shell |
+| Iron | Metal casing with side plates |
+| Copper | Copper shell with weathered accents |
+| Gold | Filigree rails and crown |
+| Redstone | Wide angular core |
+| Diamond | Stepped crystal point |
+| Nerosium | Pale metallic shell with asymmetric fins |
+| Nerosteel | Dark casing with bright braces |
+| Xertz Quartz | Violet crystal with side spurs |
+| Cindrite | Warm fractured shell with a crest |
+| Glacite | Broad icy base and pointed tip |
+| Hematite | Rust-red layered casing with iron braces |
+| Voidglass | Dark core with an asymmetric violet crystal crown |
+
+The same materials have matching fragment models based on the seed's mineral shape. Other materials can
+use the tintable metal, crystal or carbon item families through their datapack `visual_family`; generic
+and unknown materials use the existing tinted seed and fragment models. Items made before this field
+was added keep their saved appearance data until replaced, and older Minecraft versions retain the
+generic item fallback. Planted crops use bounded metal, crystal,
+carbon or generic model families across all eight growth stages; unknown materials use generic. Older
+plants keep their saved material and history and adopt their family's shape when they next grow or are
+harvested. Resource packs can extend the component selector in
+`assets/neroagriculture/items/resource_seed.json` and add models under `models/item/seed/`; include a case
+for each tier that should use the design, and retain the fallback for unrecognised materials.
+
+Mars Hematite and Nyxara Voidglass use the metal and crystal planted-crop families respectively.
+Resource crop sprites use neutral shading so their catalog colours remain visible when tinted.
 
 ## Texture pipeline
 
-All textures **and** their model/blockstate/item-model JSON are produced by a single deterministic
-generator, so the art and the models can never drift apart:
+Most original textures and models were produced by a deterministic generator. The resource crop
+blockstate and curated resource models are hand-maintained and must not be overwritten by regeneration.
+Grow beds have tier marks as well as colour, a planted soil tray and a nutrient-window motif; machine
+faces have distinct functional glyphs and instrument panels.
 
 - `tools/gen_textures.py` — 32×32 pixel-art painters in the shared Neroland family style
   (cf. `../nerotech/tools/gen_textures.py`): a lab-white composite base with a 2px bevel and corner
   rivets, recessed screens, green status LEDs, and a per-name deterministic seed so a re-run is
   byte-stable.
-- Run `python3 tools/gen_textures.py` to fill in any missing assets, or `--force` to repaint the
-  whole set. The tool is **additive by default** and never clobbers an existing PNG without `--force`.
+- Run `python3 tools/gen_textures.py --refresh-panels` to repaint only machine side and grow-bed side
+  and top textures, without changing models or blockstates. The general generator also writes model
+  and blockstate JSON, including hand-maintained files; review its effects before running it.
 - It writes `textures/block/*`, `textures/item/*`, `textures/gui/*` and the matching
   `models/block/*`, `models/item/*`, `blockstates/*` under
   `common/src/main/resources/assets/neroagriculture`.
@@ -89,7 +129,7 @@ per loader.
 
 `/neroagriculture gallery` builds a working farm: a 3×2 grid of tier grow beds, each powered
 (Creative Battery) and nutrient-filled, with a fully grown ore crop on top (Coal — a Territe crop — on a
-Forgite bed, because the Territe bed is deliberately a passive plain block with no seed/output slots;
+Forgite bed;
 Iron, Copper, Gold on Forgite; Diamond, Emerald on Orbite), flanked by a Planter and Harvester. Every
 crop is at max age, so **right-clicking a grown crop harvests its fragment and leaves the crop planted**
 (age resets to 0). Higher-tier ores still need their Core progression gate open to harvest — intended
