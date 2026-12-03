@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroagriculture/link-module/>
+
 # NeroLink Module (Companion Clients)
 
 NeroAgriculture registers a **link module** with Neroland Core, so a companion client can show you your

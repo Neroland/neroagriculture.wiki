@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroagriculture/stage-2-foundation/>
+
 # Stage 2 foundation and stable IDs
 
 Stage 2 fixes the save-facing registry catalog before gameplay systems start. Material-specific

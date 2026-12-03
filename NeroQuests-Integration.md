@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroagriculture/neroquests-integration/>
+
 # NeroQuests integration
 
 NeroAgriculture ships a **quest pack** for NeroQuests inside its own jar. It is plain data (JSON plus

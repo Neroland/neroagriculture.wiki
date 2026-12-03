@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroagriculture/grow-beds/>
+
 # Grow Beds
 
 Grow beds determine the highest material tier a resource crop may cultivate. A higher-tier bed may host a

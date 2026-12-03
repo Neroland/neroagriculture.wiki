@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroagriculture/nutrient-fluid/>
+
 # Nutrient Fluid
 
 **Nutrient Solution** (Nutrient fluid) is what powered grow beds drink. Every powered bed, greenhouse with

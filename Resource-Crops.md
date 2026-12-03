@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroagriculture/resource-crops/>
+
 # Resource Crops
 
 One generic resource-crop block represents every catalog material. Its block state stores only the

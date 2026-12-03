@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroagriculture/biofuel-and-fragment-blocks/>
+
 # Biofuel and Fragment Blocks
 
 Stage 12 turns farm surplus into power and compacts fragments into storage and decoration.

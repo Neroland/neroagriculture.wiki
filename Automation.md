@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroagriculture/automation/>
+
 # Automation — Planter and Harvester
 
 The **Planter** and **Harvester** are NF-powered machines that work a square area of grow beds around

@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroagriculture/fusion-and-alloy-seeds/>
+
 # Fusion and alloy seeds
 
 **Fusion** combines two resources into a **combined/alloy seed** in the Fragment Infuser — the way to

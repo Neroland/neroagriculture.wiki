@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroagriculture/material-recipe-datapacks/>
+
 # Material Recipe Datapacks
 
 Fabrication recipes live below `data/<namespace>/recipe/` and use one of five registered types:

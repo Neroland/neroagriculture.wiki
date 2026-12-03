@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroagriculture/oxygen-and-life-support/>
+
 # Oxygen and Life Support
 
 A powered [greenhouse](Greenhouse-Construction.md) keeps its interior breathable by spending Nero Flux and

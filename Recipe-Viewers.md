@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroagriculture/recipe-viewers/>
+
 # Recipe Viewers (JEI & EMI)
 
 NeroAgriculture's fabrication recipes show up in both **JEI** and **EMI**. Both are optional: the mod

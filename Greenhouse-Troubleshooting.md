@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroagriculture/greenhouse-troubleshooting/>
+
 # Greenhouse Troubleshooting
 
 Right-click the **Greenhouse Controller** to see its status, then match it below.

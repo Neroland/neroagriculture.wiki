@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroagriculture/privacy-and-erasure/>
+
 # Privacy and Data Erasure
 
 NeroAgriculture is built to be POPIA- and GDPR-friendly: it stores the minimum player data, never a name,

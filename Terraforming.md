@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroagriculture/terraforming/>
+
 # Terraforming
 
 Terraforming makes a hostile region habitable for open-air farming. In NeroAgriculture it changes only the

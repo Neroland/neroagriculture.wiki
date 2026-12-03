@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroagriculture/nerospace-integration/>
+
 # Nerospace Integration
 
 NeroAgriculture integrates with Nerospace in two independent places:

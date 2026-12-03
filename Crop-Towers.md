@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroagriculture/crop-towers/>
+
 # Automated Crop Towers
 
 A crop tower is a vertical multiblock that farms many crops in a compact footprint, hands-free. It is

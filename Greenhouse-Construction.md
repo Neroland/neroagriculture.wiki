@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroagriculture/greenhouse-construction/>
+
 # Greenhouse Construction
 
 A greenhouse is a sealed room that maintains a controlled growing atmosphere — temperate, oxygenated and

@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroagriculture/seed-research/>
+
 # Seed Research
 
 The Seed Research Bench turns physical samples into Core-managed knowledge. Insert a sample, open the

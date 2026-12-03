@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroagriculture/resource-fragment/>
+
 # Resource Fragment
 
 Resource Fragment is a component-backed item produced by mature resource crops. Each stack carries the

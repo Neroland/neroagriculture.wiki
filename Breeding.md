@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroagriculture/breeding/>
+
 # Breeding and Mutations
 
 Beyond tuning traits, crops can produce **new strains**. Breeding is data-driven: a datapack breeding entry

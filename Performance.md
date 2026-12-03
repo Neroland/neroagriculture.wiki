@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroagriculture/performance/>
+
 # Performance
 
 NeroAgriculture is designed to stay cheap even at colony scale. The core rule is that **nothing scans the

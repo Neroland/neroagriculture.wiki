@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroagriculture/crafting-recipes/>
+
 # Crafting recipes
 
 Every NeroAgriculture block and base item is craftable in survival on a vanilla crafting table. Recipes

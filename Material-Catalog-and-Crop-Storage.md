@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroagriculture/material-catalog-and-crop-storage/>
+
 # Material catalog and crop storage
 
 NeroAgriculture resolves one deterministic, server-authoritative material catalog after item tags and

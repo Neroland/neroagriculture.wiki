@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroagriculture/alien-crops/>
+
 # Alien Crops
 
 Alien crops are natural (non-engineered) species with exotic products used in food and, in later stages,

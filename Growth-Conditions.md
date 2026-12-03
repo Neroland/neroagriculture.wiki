@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/neroagriculture/growth-conditions/>
+
 # Growth Conditions
 
 Each random growth attempt is server-authoritative and local to the crop. It fails closed at the first
